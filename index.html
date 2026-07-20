@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pohon Literasi Kelas VI SDLB - SLB SUSHRUSA</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#dff5df;
+text-align:center;
+}
+
+header{
+background:#2e7d32;
+color:white;
+padding:25px;
+}
+
+header h1{
+margin:0;
+font-size:40px;
+}
+
+header h2{
+margin:10px;
+font-weight:normal;
+}
+
+.tree{
+font-size:120px;
+margin-top:20px;
+animation:goyang 3s infinite;
+}
+
+@keyframes goyang{
+0%{transform:rotate(-2deg);}
+50%{transform:rotate(2deg);}
+100%{transform:rotate(-2deg);}
+}
+
+.card{
+background:white;
+width:90%;
+max-width:900px;
+margin:auto;
+padding:25px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+margin-bottom:30px;
+}
+
+h3{
+color:#2e7d32;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.menu button{
+background:#43a047;
+color:white;
+border:none;
+padding:18px;
+font-size:18px;
+border-radius:15px;
+cursor:pointer;
+transition:.3s;
+}
+
+.menu button:hover{
+background:#1b5e20;
+transform:scale(1.05);
+}
+
+#isi{
+margin-top:25px;
+background:#f4fff4;
+padding:20px;
+border-radius:15px;
+text-align:left;
+line-height:1.8;
+font-size:18px;
+}
+
+footer{
+background:#2e7d32;
+color:white;
+padding:20px;
+margin-top:30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🌳 POHON LITERASI</h1>
+
+<h2>KELAS VI SDLB</h2>
+
+<h2>SLB SUSHRUSA</h2>
+
+</header>
+
+<div class="tree">🌳</div>
+
+<div class="card">
+
+<h3>Selamat Datang</h3>
+
+<p>
+
+Pohon Literasi Digital adalah media pembelajaran yang membantu peserta didik belajar dengan cara yang menyenangkan.
+
+Silakan klik salah satu menu di bawah ini.
+
+</p>
+
+<div class="menu">
+
+<button onclick="materi('bahasa')">📚 Bahasa Indonesia</button>
+
+<button onclick="materi('matematika')">➕ Matematika</button>
+
+<button onclick="materi('ipas')">🌍 IPAS</button>
+
+<button onclick="materi('agama')">🙏 Agama</button>
+
+<button onclick="materi('video')">🎥 Video</button>
+
+<button onclick="materi('game')">🎮 Game</button>
+
+</div>
+
+<div id="isi">
+
+<b>Apa itu Pohon Literasi?</b>
+
+<br><br>
+
+Pohon Literasi adalah simbol bahwa ilmu akan terus tumbuh seperti pohon.
+
+Semakin rajin membaca dan belajar, semakin banyak pengetahuan yang kita miliki.
+
+Mari menjadi pembaca yang hebat!
+
+</div>
+
+</div>
+
+<footer>
+
+🌱 Membaca Hari Ini, Sukses di Masa Depan 🌱
+
+</footer>
+
+<script>
+
+function materi(menu){
+
+let isi=document.getElementById("isi");
+
+if(menu=="bahasa"){
+
+isi.innerHTML="<h3>📚 Bahasa Indonesia</h3><p>Mari belajar membaca cerita pendek, mengenal kosakata baru, dan melatih kemampuan membaca setiap hari.</p>";
+
+}
+
+if(menu=="matematika"){
+
+isi.innerHTML="<h3>➕ Matematika</h3><p>Belajar penjumlahan, pengurangan, mengenal uang, serta menghitung benda di sekitar kita.</p>";
+
+}
+
+if(menu=="ipas"){
+
+isi.innerHTML="<h3>🌍 IPAS</h3><p>Mengenal tumbuhan, hewan, cuaca, lingkungan, dan kehidupan sehari-hari.</p>";
+
+}
+
+if(menu=="agama"){
+
+isi.innerHTML="<h3>🙏 Pendidikan Agama</h3><p>Belajar berdoa, bersikap baik kepada sesama, dan menghormati orang tua serta guru.</p>";
+
+}
+
+if(menu=="video"){
+
+isi.innerHTML="<h3>🎥 Video Pembelajaran</h3><p>Nantinya guru dapat menambahkan tautan video pembelajaran di bagian ini.</p>";
+
+}
+
+if(menu=="game"){
+
+isi.innerHTML="<h3>🎮 Game Edukasi</h3><p>Nantinya guru dapat menambahkan tautan Wordwall, Educandy, atau permainan edukasi lainnya.</p>";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
